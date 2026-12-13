@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KI2504 — Kompyuter injiniringi | Kokand University Andijan Branch</title>
+  <meta name="description" content="KI2504 — Kokand University Andijan Branch qoshidagi Kompyuter injiniringi guruhi. 30 talaba, zamonaviy dasturlash, sun’iy intellekt va real loyihalar.">
+  <meta name="theme-color" content="#06070f" id="themeColor">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KI2504 — Kompyuter injiniringi">
+  <meta property="og:description" content="Kokand University Andijan Branch. 30 talaba, bitta jamoa, cheksiz imkoniyatlar.">
+  <meta property="og:locale" content="uz_UZ">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('ki2504-theme');
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.setAttribute('data-theme', stored);
+        }
+      } catch (e) {}
+      var themeMeta = document.querySelector('#themeColor');
+      if (themeMeta) {
+        themeMeta.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'light' ? '#f4f5fb' : '#06070f');
+      }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "KI2504 — Kompyuter injiniringi",
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "name": "Kokand University Andijan Branch",
+        "url": "https://kuaf.uz"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Andijon",
+        "addressCountry": "UZ",
+        "streetAddress": "Bobur shoh ko'chasi, 2-B"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Asosiy mazmunga o‘tish</a>
+  <noscript>
+    <div class="container"><p class="noscript-note">Saytning to‘liq ishlashi uchun brauzeringizda JavaScript’ni yoqing. Talabalar ro‘yxati, qidiruv va forma JavaScript orqali ishlaydi.</p></div>
+  </noscript>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5 9 8l-2 2c1 2.5 3 4.5 5.5 5.5l2-2 4.5 2.5-1.5 3c-.5 1-1.5 1.5-2.5 1.5C8.5 20.5 3.5 15.5 3.5 8.5c0-1 .5-2 1.5-2.5l1.5-2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21 4.5 2.8 11.6c-.9.3-.9 1.5.1 1.7l4.3 1.2 1.6 5c.3.9 1.4 1.1 2 .4l2.4-2.6 4.5 3.3c.8.6 1.9.1 2-.9L21.9 5.7c.2-1-.7-1.7-1.5-1.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m7.2 14.4 9.9-6.4-8.1 7.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 20.5c-4 1.1-4-2.1-5.5-2.6M15 21v-3.2c0-.9.1-1.3-.4-1.9 2.6-.3 5.4-1.3 5.4-5.8 0-1.3-.4-2.4-1.2-3.3.1-.3.6-1.6-.1-3.3 0 0-1-.3-3.4 1.2a11.6 11.6 0 0 0-6.2 0C6.7 3.2 5.7 3.5 5.7 3.5c-.7 1.7-.2 3-.1 3.3-.8.9-1.2 2-1.2 3.3 0 4.5 2.8 5.5 5.4 5.8-.4.4-.5.9-.5 1.5V21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.7 2.3 6.4 7 7-4.7.6-6.4 2.3-7 7-.6-4.7-2.3-6.4-7-7 4.7-.6 6.4-2.3 7-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18.5 15.5c.3 2.1 1 2.8 3 3-2 .3-2.7 1-3 3-.3-2-1-2.7-3-3 2-.2 2.7-.9 3-3Z" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4.5 4L8 16m8-8 4.5 4L16 16M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3M18 9h3m-3 6h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.9 7 9.5 4.1-1.6 7-5.2 7-9.5V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark"><img src="assets/ki2504-mark.svg" alt=""></div>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-text">KI2504 <span>·</span> yuklanmoqda</p>
+  </div>
+  <noscript><style>.loader { display: none !important; }</style></noscript>
+
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-aurora aurora-1"></div>
+    <div class="bg-aurora aurora-2"></div>
+    <div class="bg-aurora aurora-3"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="KI2504 — Computer Engineering — bosh sahifa">
+        <img class="brand-mark" src="assets/ki2504-mark.svg" alt="" width="44" height="44">
+        <span class="brand-text">
+          <strong>KI<span>2504</span></strong>
+          <small>Computer Engineering</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Asosiy navigatsiya">
+        <a class="nav-link is-active" href="#home">Bosh sahifa</a>
+        <a class="nav-link" href="#guruh">Guruh</a>
+        <a class="nav-link" href="#yonalish">Yo‘nalish</a>
+        <a class="nav-link" href="#talabalar">Talabalar</a>
+        <a class="nav-link" href="#loyihalar">Loyihalar</a>
+        <a class="nav-link" href="#aloqa">Aloqa</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-trigger" id="searchTrigger" type="button" aria-label="Sayt bo‘yicha qidirish" aria-haspopup="dialog">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <span class="kbd-hint" aria-hidden="true"><kbd>⌘</kbd><kbd>K</kbd></span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Yorug‘ rejimga o‘tish" aria-pressed="false">
+          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="#aloqa">
+          Bog‘lanish
+          <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+        </a>
+        <button class="icon-btn burger" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav aria-label="Mobil navigatsiya">
+        <a class="mobile-link" href="#home"><span>01</span>Bosh sahifa</a>
+        <a class="mobile-link" href="#guruh"><span>02</span>Guruh</a>
+        <a class="mobile-link" href="#yonalish"><span>03</span>Yo‘nalish</a>
+        <a class="mobile-link" href="#talabalar"><span>04</span>Talabalar</a>
+        <a class="mobile-link" href="#loyihalar"><span>05</span>Loyihalar</a>
+        <a class="mobile-link" href="#aloqa"><span>06</span>Aloqa</a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <button class="btn btn-ghost" id="mobileSearch" type="button">
+          <svg class="icon"><use href="#i-search"/></svg>
+          Qidirish
+        </button>
+        <a class="btn btn-primary" href="mailto:ki2504@kokanduni.uz">
+          <svg class="icon"><use href="#i-mail"/></svg>
+          Email yozish
+        </a>
+      </div>
+      <p class="mobile-menu-note">Kokand University · Andijan Branch</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <a class="university-chip reveal" href="https://kuaf.uz" target="_blank" rel="noopener">
+            <span class="univ-logo">
+              <img src="assets/kokand-university.svg" alt="" width="44" height="44">
+            </span>
+            <span class="univ-text">
+              <strong>Kokand University</strong>
+              <small>Andijan Branch</small>
+            </span>
+            <span class="univ-verified" title="Rasmiy filial">
+              <svg class="icon icon-sm"><use href="#i-check"/></svg>
+            </span>
+          </a>
+
+          <p class="eyebrow reveal" style="--delay:.05s">
+            <span class="eyebrow-dot"></span>
+            Kompyuter injiniringi · 2024—2028
+          </p>
+
+          <h1 class="hero-title reveal" style="--delay:.1s">
+            <span class="hero-title-top">Kelajakni kod bilan quramiz.</span>
+            <span class="hero-title-code" data-text="KI2504">KI2504</span>
+          </h1>
+
+          <p class="hero-sub reveal" style="--delay:.16s">
+            Biz — <strong>Kokand University Andijan Branch</strong> qoshidagi 30 nafar
+            izlanuvchan talaba. Dasturlash, sun’iy intellekt va dizaynni birlashtirib,
+            oddiy g‘oyalarni haqiqiy mahsulotga aylantiramiz.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay:.22s">
+            <a class="btn btn-primary btn-lg" href="#talabalar">
+              Guruh bilan tanishing
+              <svg class="icon"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#yonalish">
+              <svg class="icon"><use href="#i-layers"/></svg>
+              Ta’lim dasturi
+            </a>
+          </div>
+
+          <dl class="hero-stats reveal" style="--delay:.28s">
+            <div><dt>Talaba</dt><dd><span data-count="30">30</span></dd></div>
+            <div><dt>Fan</dt><dd><span data-count="24">24</span></dd></div>
+            <div><dt>Kurs</dt><dd><span data-count="4">4</span></dd></div>
+            <div><dt>Jamoa</dt><dd><span data-count="1">1</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay:.15s" aria-hidden="true">
+          <div class="stage-glow"></div>
+          <div class="stage-orbit orbit-a"><span></span></div>
+          <div class="stage-orbit orbit-b"><span></span></div>
+          <div class="stage-orbit orbit-c"></div>
+          <div class="stage-core" data-tilt>
+            <img src="assets/ki2504-mark.svg" alt="" width="150" height="150">
+            <span class="core-line"></span>
+            <span class="core-label">Computer<br>Engineering</span>
+          </div>
+          <div class="float-chip chip-a">
+            <span class="chip-icon"><svg class="icon"><use href="#i-cpu"/></svg></span>
+            <span><strong>30</strong> talaba</span>
+          </div>
+          <div class="float-chip chip-b">
+            <span class="chip-icon"><svg class="icon"><use href="#i-code"/></svg></span>
+            <span><strong>24</strong> fan</span>
+          </div>
+          <div class="float-chip chip-c">
+            <span class="status-dot"></span>
+            <span>Andijon, UZ</span>
+          </div>
+          <div class="stage-badge">
+            <svg class="icon"><use href="#i-spark"/></svg>
+            <span>KI2504</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="container hero-bottom-inner">
+          <span class="hero-scroll"><span class="scroll-line"></span> Pastga suring</span>
+          <div class="hero-uni">
+            <span class="uni-line"></span>
+            <img src="assets/kokand-university.svg" alt="" width="26" height="26">
+            <span>Kokand University Andijan Branch</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><i>◆</i><span>C++</span><i>◆</i><span>JavaScript</span><i>◆</i><span>React</span><i>◆</i><span>Node.js</span><i>◆</i><span>Flutter</span><i>◆</i><span>AI &amp; ML</span><i>◆</i><span>Docker</span><i>◆</i><span>Git</span><i>◆</i><span>Figma</span><i>◆</i><span>Linux</span><i>◆</i><span>SQL</span><i>◆</i>
+        <span>Python</span><i>◆</i><span>C++</span><i>◆</i><span>JavaScript</span><i>◆</i><span>React</span><i>◆</i><span>Node.js</span><i>◆</i><span>Flutter</span><i>◆</i><span>AI &amp; ML</span><i>◆</i><span>Docker</span><i>◆</i><span>Git</span><i>◆</i><span>Figma</span><i>◆</i><span>Linux</span><i>◆</i><span>SQL</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="guruh">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-num">01</span> Guruh haqida</p>
+            <h2 class="section-title reveal" style="--delay:.05s">Shunchaki guruh emas —<br><span class="grad-text">bir oila.</span></h2>
+          </div>
+          <p class="section-lead reveal" style="--delay:.1s">
+            2024-yilda tashkil topgan KI2504 — turli qiziqishdagi, lekin bitta maqsad sari
+            intilayotgan talabalar jamoasi. Biz birga o‘qiymiz, birga xato qilamiz va birga o‘samiz.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card bento-mission reveal" data-glow>
+            <span class="card-label"><svg class="icon"><use href="#i-spark"/></svg> Missiyamiz</span>
+            <h3>Texnologiya orqali<br>Andijonni dunyoga tanitish.</h3>
+            <p>
+              Har bir loyihamizda sifat, halollik va jamoaviylikni birinchi o‘ringa qo‘yamiz.
+              Maqsad — nafaqat yaxshi baho, balki bozorda ishlaydigan mahsulot yaratish.
+            </p>
+            <div class="mission-sign">
+              <span class="sign-line"></span>
+              <span>KI2504 jamoasi</span>
+            </div>
+            <div class="mission-art" aria-hidden="true">
+              <span class="art-ring"></span>
+              <span class="art-ring art-ring-2"></span>
+              <span class="art-dot"></span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-stat reveal" style="--delay:.05s" data-glow>
+            <span class="stat-number"><span data-count="30">30</span></span>
+            <span class="stat-label">Talaba</span>
+            <p>Har biri o‘z yo‘nalishida kuchli. Birgalikda — to‘xtatib bo‘lmaydigan kuch.</p>
+            <div class="avatar-stack" aria-hidden="true">
+              <span style="--h:265">AK</span><span style="--h:190">MY</span><span style="--h:320">ST</span><span style="--h:45">NR</span><span>+26</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-code reveal" style="--delay:.1s" data-glow>
+            <div class="code-head">
+              <span class="code-dots"><i></i><i></i><i></i></span>
+              <span>kelajak.py</span>
+            </div>
+            <pre class="code-block"><code><span class="c-kw">class</span> <span class="c-cls">KI2504</span>:
+    <span class="c-fn">def</span> <span class="c-fn">__init__</span>(self):
+        self.students = <span class="c-num">30</span>
+        self.dreams = <span class="c-str">"cheksiz"</span>
+        self.stack = [<span class="c-str">"Python"</span>, <span class="c-str">"React"</span>, <span class="c-str">"AI"</span>]
+
+    <span class="c-fn">def</span> <span class="c-fn">build_future</span>(self):
+        <span class="c-kw">return</span> <span class="c-str">"birga, har kuni"</span></code></pre>
+            <span class="code-glow" aria-hidden="true"></span>
+          </article>
+
+          <article class="bento-card bento-location reveal" style="--delay:.15s" data-glow>
+            <div class="loc-head">
+              <span class="card-label"><svg class="icon"><use href="#i-pin"/></svg> Bizning manzil</span>
+              <span class="loc-clock" id="locClock">--:--</span>
+            </div>
+            <h3>Andijon</h3>
+            <p>Bobur shoh ko‘chasi, 2-B</p>
+            <div class="loc-map" aria-hidden="true">
+              <span class="map-grid"></span>
+              <span class="map-pin"><i></i></span>
+              <span class="map-label">KUAF</span>
+              <span class="map-road road-a"></span>
+              <span class="map-road road-b"></span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-values reveal" style="--delay:.2s" data-glow>
+            <span class="card-label"><svg class="icon"><use href="#i-shield"/></svg> Qadriyatlarimiz</span>
+            <ul class="value-list">
+              <li><span>01</span> Halollik va ochiqlik</li>
+              <li><span>02</span> Jamoa — birinchi o‘rinda</li>
+              <li><span>03</span> Har kuni bir qadam oldinga</li>
+              <li><span>04</span> Bilimni ulashish</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIRECTION / CURRICULUM ============ -->
+    <section class="section" id="yonalish">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-num">02</span> Yo‘nalish</p>
+            <h2 class="section-title reveal" style="--delay:.05s">4 yil. 24 fan.<br><span class="grad-text">Cheksiz amaliyot.</span></h2>
+          </div>
+          <p class="section-lead reveal" style="--delay:.1s">
+            Nazariya — poydevor, amaliyot — tom. Har semestrda yangi texnologiya,
+            har yilda haqiqiy loyiha. Quyida to‘liq o‘quv yo‘limiz bilan tanishing.
+          </p>
+        </div>
+
+        <div class="curriculum reveal">
+          <div class="curriculum-tabs" role="tablist" aria-label="Kurslar">
+            <button class="tab-btn is-active" id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1" type="button" data-tab="1">
+              <span class="tab-year">1-kurs</span>
+              <span class="tab-sub">2024 — 2025</span>
+            </button>
+            <button class="tab-btn" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" type="button" data-tab="2" tabindex="-1">
+              <span class="tab-year">2-kurs</span>
+              <span class="tab-sub">2025 — 2026</span>
+            </button>
+            <button class="tab-btn" id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3" type="button" data-tab="3" tabindex="-1">
+              <span class="tab-year">3-kurs</span>
+              <span class="tab-sub">2026 — 2027</span>
+            </button>
+            <button class="tab-btn" id="tab-4" role="tab" aria-selected="false" aria-controls="panel-4" type="button" data-tab="4" tabindex="-1">
+              <span class="tab-year">4-kurs</span>
+              <span class="tab-sub">2027 — 2028</span>
+            </button>
+            <span class="tab-indicator" aria-hidden="true"></span>
+          </div>
+
+          <div class="curriculum-panels">
+            <div class="tab-panel is-active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+              <div class="panel-top">
+                <span class="panel-index">01</span>
+                <div>
+                  <h3>Poydevor</h3>
+                  <p>Algoritmik fikrlash, dasturlash asoslari va matematika.</p>
+                </div>
+              </div>
+              <ul class="subject-list">
+                <li><span>01</span>Dasturlash asoslari <em>Python</em></li>
+                <li><span>02</span>Diskret matematika <em>Mantiq</em></li>
+                <li><span>03</span>Kompyuter arxitekturasi <em>Hardware</em></li>
+                <li><span>04</span>Web texnologiyalari <em>HTML/CSS</em></li>
+                <li><span>05</span>Ingliz tili <em>IT English</em></li>
+                <li><span>06</span>Oliy matematika <em>Analiz</em></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+              <div class="panel-top">
+                <span class="panel-index">02</span>
+                <div>
+                  <h3>Chuqurlashuv</h3>
+                  <p>Ma’lumotlar bazasi, obyektga yo‘naltirilgan dasturlash va tarmoqlar.</p>
+                </div>
+              </div>
+              <ul class="subject-list">
+                <li><span>01</span>OOP va dizayn patternlari <em>Java</em></li>
+                <li><span>02</span>Ma’lumotlar bazalari <em>SQL</em></li>
+                <li><span>03</span>Kompyuter tarmoqlari <em>TCP/IP</em></li>
+                <li><span>04</span>Frontend dasturlash <em>React</em></li>
+                <li><span>05</span>Backend dasturlash <em>Node.js</em></li>
+                <li><span>06</span>Kiberxavfsizlik asoslari <em>Security</em></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+              <div class="panel-top">
+                <span class="panel-index">03</span>
+                <div>
+                  <h3>Mutaxassislik</h3>
+                  <p>Sun’iy intellekt, mobil ilovalar va bulutli texnologiyalar.</p>
+                </div>
+              </div>
+              <ul class="subject-list">
+                <li><span>01</span>Sun’iy intellekt <em>AI / ML</em></li>
+                <li><span>02</span>Mobil dasturlash <em>Flutter</em></li>
+                <li><span>03</span>Bulutli hisoblash <em>AWS</em></li>
+                <li><span>04</span>DevOps asoslari <em>Docker</em></li>
+                <li><span>05</span>UI/UX dizayn <em>Figma</em></li>
+                <li><span>06</span>Loyiha boshqaruvi <em>Agile</em></li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+              <div class="panel-top">
+                <span class="panel-index">04</span>
+                <div>
+                  <h3>Ishga tayyorlik</h3>
+                  <p>Diplom loyihasi, amaliyot va karyera ko‘nikmalari.</p>
+                </div>
+              </div>
+              <ul class="subject-list">
+                <li><span>01</span>Diplom loyihasi <em>Capstone</em></li>
+                <li><span>02</span>Ishlab chiqarish amaliyoti <em>Internship</em></li>
+                <li><span>03</span>Startup asoslari <em>Business</em></li>
+                <li><span>04</span>Kasbiy ingliz tili <em>Interview</em></li>
+                <li><span>05</span>Open source <em>GitHub</em></li>
+                <li><span>06</span>Karyera va portfel <em>Career</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="curriculum-aside">
+            <div class="tech-stack">
+              <span class="aside-label">Asosiy texnologiyalar</span>
+              <div class="stack-chips">
+                <span>Python</span><span>JavaScript</span><span>React</span><span>Node.js</span>
+                <span>Flutter</span><span>PostgreSQL</span><span>Docker</span><span>Figma</span>
+                <span>TensorFlow</span><span>Git</span>
+              </div>
+            </div>
+            <div class="aside-note">
+              <svg class="icon"><use href="#i-spark"/></svg>
+              <p>Har semestr yakunida <strong>jamoa loyihasi</strong> va himoya. Bilim — amaliyotda mustahkamlanadi.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STUDENTS ============ -->
+    <section class="section" id="talabalar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-num">03</span> Jamoa</p>
+            <h2 class="section-title reveal" style="--delay:.05s">30 talaba.<br><span class="grad-text">30 ta kuchli tomon.</span></h2>
+          </div>
+          <p class="section-lead reveal" style="--delay:.1s">
+            Dizaynerlar, dasturchilar, analitiklar va kelajak muhandislari.
+            Kartani bosib, har bir talaba haqida batafsil ma’lumot oling.
+          </p>
+        </div>
+
+        <div class="students-toolbar reveal">
+          <label class="search-field" for="studentSearch">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <input id="studentSearch" type="search" placeholder="Ism yoki yo‘nalish bo‘yicha qidirish..." autocomplete="off">
+            <span class="search-count" id="searchCount" role="status" aria-live="polite">30 / 30</span>
+          </label>
+          <div class="filter-chips" role="group" aria-label="Yo‘nalish bo‘yicha filtr">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Barchasi</button>
+            <button class="filter-chip" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button class="filter-chip" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+            <button class="filter-chip" type="button" data-filter="ai" aria-pressed="false">AI / ML</button>
+            <button class="filter-chip" type="button" data-filter="mobile" aria-pressed="false">Mobil</button>
+            <button class="filter-chip" type="button" data-filter="design" aria-pressed="false">Dizayn</button>
+            <button class="filter-chip" type="button" data-filter="security" aria-pressed="false">Xavfsizlik</button>
+          </div>
+        </div>
+
+        <div class="students-grid" id="studentGrid"></div>
+
+        <div class="students-empty" id="studentsEmpty" hidden>
+          <div class="empty-icon"><svg class="icon"><use href="#i-search"/></svg></div>
+          <h3>Hech kim topilmadi</h3>
+          <p>Boshqa ism yoki yo‘nalishni sinab ko‘ring.</p>
+          <button class="btn btn-ghost btn-sm" id="resetStudents" type="button">Filtrni tozalash</button>
+        </div>
+
+        <div class="students-foot reveal">
+          <p><span class="status-dot"></span> Guruh sardori: <strong>Abbos Karimov</strong> · 30 nafar talaba faol</p>
+          <a class="link-arrow" href="#aloqa">Jamoaga qo‘shilish <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="loyihalar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-num">04</span> Loyihalar</p>
+            <h2 class="section-title reveal" style="--delay:.05s">G‘oyadan<br><span class="grad-text">mahsulotgacha.</span></h2>
+          </div>
+          <p class="section-lead reveal" style="--delay:.1s">
+            O‘quv loyihalari emas — haqiqiy muammolarga yechim. Har biri jamoa
+            mehnati, kechki uchrashuvlar va cheksiz iteratsiyalar natijasi.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-large reveal" data-glow>
+            <div class="project-art art-campus" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body">
+                  <div class="mock-side"><span></span><span></span><span></span><span></span></div>
+                  <div class="mock-main">
+                    <div class="mock-title"></div>
+                    <div class="mock-map"><span class="mock-pin"></span><span class="mock-path"></span></div>
+                    <div class="mock-rows"><span></span><span></span></div>
+                  </div>
+                </div>
+              </div>
+              <span class="art-badge">01</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>React</span><span>Python</span><span>GIS</span></div>
+              <h3>Smart Campus</h3>
+              <p>Kampustagi bo‘sh xonalar, dars jadvali va yo‘nalishni real vaqtda ko‘rsatuvchi interaktiv xarita.</p>
+              <a class="project-link" href="#aloqa">Batafsil <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay:.05s" data-glow>
+            <div class="project-art art-face" aria-hidden="true">
+              <div class="face-frame"><span class="face-corner tl"></span><span class="face-corner tr"></span><span class="face-corner bl"></span><span class="face-corner br"></span><span class="face-dot"></span><span class="face-scan"></span></div>
+              <span class="art-badge">02</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>OpenCV</span><span>FastAPI</span></div>
+              <h3>FacePass</h3>
+              <p>Yuzni tanish orqali davomat tizimi. Bir soniyada — aniq va xavfsiz.</p>
+              <a class="project-link" href="#aloqa">Batafsil <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay:.1s" data-glow>
+            <div class="project-art art-eco" aria-hidden="true">
+              <div class="eco-ring"></div>
+              <div class="eco-bars"><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="eco-glow"></div>
+              <span class="art-badge">03</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Flutter</span><span>Firebase</span></div>
+              <h3>EcoTrack</h3>
+              <p>Shahar havosini monitoring qiluvchi mobil ilova. Ma’lumot — har bir nafas uchun.</p>
+              <a class="project-link" href="#aloqa">Batafsil <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay:.15s" data-glow>
+            <div class="project-art art-code" aria-hidden="true">
+              <div class="code-lines"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <span class="code-cursor"></span>
+              <span class="art-badge">04</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Next.js</span><span>Node.js</span></div>
+              <h3>CodeKids</h3>
+              <p>Maktab o‘quvchilari uchun o‘yinlashtirilgan dasturlash platformasi.</p>
+              <a class="project-link" href="#aloqa">Batafsil <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay:.2s" data-glow>
+            <div class="project-art art-ai" aria-hidden="true">
+              <div class="neural">
+                <span style="--x:12%;--y:22%"></span><span style="--x:12%;--y:55%"></span><span style="--x:12%;--y:82%"></span>
+                <span style="--x:48%;--y:12%"></span><span style="--x:48%;--y:42%"></span><span style="--x:48%;--y:72%"></span>
+                <span style="--x:84%;--y:32%"></span><span style="--x:84%;--y:68%"></span>
+                <i class="n-line l1"></i><i class="n-line l2"></i><i class="n-line l3"></i><i class="n-line l4"></i>
+              </div>
+              <span class="art-badge">05</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Python</span><span>TensorFlow</span></div>
+              <h3>AgroScan</h3>
+              <p>Paxta bargidagi kasalliklarni suratdan aniqlovchi neyron tarmoq.</p>
+              <a class="project-link" href="#aloqa">Batafsil <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card project-cta reveal" style="--delay:.25s">
+            <span class="cta-art" aria-hidden="true"></span>
+            <div class="project-body">
+              <span class="card-label">Keyingi loyiha</span>
+              <h3>G‘oyangiz<br>shu yerda boshlanadi.</h3>
+              <p>Hamkorlik, startup yoki qiziqarli muammo — bizga yozing.</p>
+              <a class="btn btn-primary" href="#aloqa">Taklif yuborish <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE ============ -->
+    <section class="section" id="yol">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal"><span class="eyebrow-num">05</span> Yo‘l xaritasi</p>
+            <h2 class="section-title reveal" style="--delay:.05s">To‘rt yil,<br><span class="grad-text">bir hikoya.</span></h2>
+          </div>
+          <p class="section-lead reveal" style="--delay:.1s">
+            Birinchi koddan diplom himoyasigacha — har bir bosqich alohida bob.
+            Mana bizning yo‘limiz.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <span class="timeline-line" aria-hidden="true"><i></i></span>
+          <article class="timeline-item reveal">
+            <div class="timeline-year">2024<span>— 2025</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-glow>
+              <span class="timeline-tag">1-kurs · Poydevor</span>
+              <h3>Birinchi qator kod</h3>
+              <p>Python, algoritmlar va birinchi mini-loyihalar. Guruh sifatida shakllanish, ichki hackathon va yangi do‘stlar.</p>
+              <div class="timeline-chips"><span>Python</span><span>Git</span><span>Hackathon</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay:.08s">
+            <div class="timeline-year">2025<span>— 2026</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-glow>
+              <span class="timeline-tag">2-kurs · Chuqurlashuv</span>
+              <h3>Jamoa loyihalari davri</h3>
+              <p>React, Node.js va ma’lumotlar bazalari. Real mijoz uchun birinchi sayt, universitet miqyosidagi taqdimot.</p>
+              <div class="timeline-chips"><span>React</span><span>Node.js</span><span>SQL</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay:.16s">
+            <div class="timeline-year">2026<span>— 2027</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-glow>
+              <span class="timeline-tag">3-kurs · Mutaxassislik</span>
+              <h3>Bozorga chiqish</h3>
+              <p>Sun’iy intellekt, mobil ilovalar va amaliyot. Startap g‘oyalari prototipga aylanadi, birinchi mijozlar paydo bo‘ladi.</p>
+              <div class="timeline-chips"><span>AI/ML</span><span>Flutter</span><span>Internship</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal" style="--delay:.24s">
+            <div class="timeline-year">2027<span>— 2028</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-glow>
+              <span class="timeline-tag">4-kurs · Natija</span>
+              <h3>Diplom va kelajak</h3>
+              <p>Capstone loyihasi, portfel va karyera. 30 talaba — 30 ta yangi imkoniyat, bitta kuchli jamoa merosi.</p>
+              <div class="timeline-chips"><span>Capstone</span><span>Portfolio</span><span>Career</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow reveal"><span class="eyebrow-num">06</span> Savol-javob</p>
+          <h2 class="section-title reveal" style="--delay:.05s">Bilishni<br><span class="grad-text">istaysizmi?</span></h2>
+          <p class="section-lead reveal" style="--delay:.1s">
+            Eng ko‘p beriladigan savollarga qisqa va aniq javoblar.
+            Boshqa savolingiz bo‘lsa — bemalol yozing.
+          </p>
+          <a class="link-arrow reveal" style="--delay:.15s" href="#aloqa">Savol berish <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary><span>KI2504 nimani anglatadi?</span><span class="faq-icon"></span></summary>
+            <div class="faq-answer"><p><strong>KI</strong> — Kompyuter injiniringi, <strong>2504</strong> — guruh raqami. Ya’ni bu Kokand University Andijan filialining kompyuter injiniringi yo‘nalishidagi 2504-guruh talabalari jamoasi.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--delay:.05s">
+            <summary><span>Guruhda nechta talaba bor?</span><span class="faq-icon"></span></summary>
+            <div class="faq-answer"><p>Guruhda jami <strong>30 nafar talaba</strong> tahsil oladi. Har birimiz turli yo‘nalishlarga qiziqamiz: frontend, backend, sun’iy intellekt, mobil dasturlash, dizayn va kiberxavfsizlik.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--delay:.1s">
+            <summary><span>Ta’lim qaysi tilda olib boriladi?</span><span class="faq-icon"></span></summary>
+            <div class="faq-answer"><p>Asosiy ta’lim <strong>o‘zbek tilida</strong>, texnik fanlar va dasturlash esa ingliz tili bilan uyg‘unlikda. IT ingliz tili barcha kurslarda alohida o‘qitiladi.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--delay:.15s">
+            <summary><span>Loyihalarda qanday qatnashish mumkin?</span><span class="faq-icon"></span></summary>
+            <div class="faq-answer"><p>Har semestrda jamoa loyihalari tashkil etiladi. Talabalar o‘z qiziqishiga qarab jamoa tanlaydi. Universitet hamkorlari va tashqi buyurtmachilar uchun loyihalar ham mavjud.</p></div>
+          </details>
+          <details class="faq-item reveal" style="--delay:.2s">
+            <summary><span>Hamkorlik yoki taklif bilan qanday bog‘lanish mumkin?</span><span class="faq-icon"></span></summary>
+            <div class="faq-answer"><p>Aloqa bo‘limidagi forma orqali yozing yoki <a href="mailto:ki2504@kokanduni.uz">ki2504@kokanduni.uz</a> manziliga xat yuboring. Odatda bir ish kuni ichida javob beramiz.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="aloqa">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <p class="eyebrow"><span class="eyebrow-num">07</span> Aloqa</p>
+            <h2 class="section-title">Keling,<br><span class="grad-text">birga quramiz.</span></h2>
+            <p class="contact-lead">
+              Loyiha taklifi, hamkorlik yoki oddiy savol — eshiklarimiz ochiq.
+              Xabar qoldiring, biz albatta javob beramiz.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+                <span class="contact-meta"><small>Email</small><a href="mailto:ki2504@kokanduni.uz">ki2504@kokanduni.uz</a></span>
+                <button class="copy-btn" id="copyEmail" type="button" aria-label="Email manzilini nusxalash">
+                  <svg class="icon icon-sm"><use href="#i-copy"/></svg>
+                </button>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+                <span class="contact-meta"><small>Telefon</small><a href="tel:+998735455555">+998 73 545-55-55</a></span>
+              </li>
+              <li>
+                <span class="contact-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+                <span class="contact-meta"><small>Manzil</small><span>Andijon, Bobur shoh ko‘chasi, 2-B</span></span>
+              </li>
+            </ul>
+
+            <a class="uni-card" href="https://kuaf.uz" target="_blank" rel="noopener">
+              <span class="uni-card-logo"><img src="assets/kokand-university.svg" alt="" width="52" height="52"></span>
+              <span class="uni-card-text">
+                <strong>Kokand University</strong>
+                <small>Andijan Branch · Rasmiy sayt</small>
+              </span>
+              <svg class="icon"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-head">
+                <h3>Xabar yuborish</h3>
+                <span class="form-status" id="formStatus" role="status" aria-live="polite">Odatda 1 ish kunida javob beramiz</span>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Ismingiz</label>
+                  <input id="name" name="name" type="text" placeholder="Masalan: Aziza" autocomplete="name" required>
+                  <span class="field-error" id="nameError" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="siz@example.com" autocomplete="email" required>
+                  <span class="field-error" id="emailError" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="subject">Mavzu</label>
+                <div class="select-wrap">
+                  <select id="subject" name="subject" required>
+                    <option value="" selected disabled>Mavzuni tanlang</option>
+                    <option value="Loyiha taklifi">Loyiha taklifi</option>
+                    <option value="Hamkorlik">Hamkorlik</option>
+                    <option value="Qabul va o‘qish">Qabul va o‘qish</option>
+                    <option value="Umumiy savol">Umumiy savol</option>
+                  </select>
+                  <svg class="icon"><use href="#i-chevron"/></svg>
+                </div>
+                <span class="field-error" id="subjectError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="message">Xabar</label>
+                <textarea id="message" name="message" rows="4" placeholder="G‘oyangiz yoki savolingiz haqida qisqacha..." required></textarea>
+                <div class="field-foot">
+                  <span class="field-error" id="messageError" aria-live="polite"></span>
+                  <span class="char-count" id="charCount">0 / 500</span>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-block" id="submitBtn" type="submit">
+                <span class="btn-label">Xabar yuborish</span>
+                <span class="btn-loading" aria-hidden="true"><i></i><i></i><i></i></span>
+                <svg class="icon"><use href="#i-arrow"/></svg>
+              </button>
+              <p class="form-privacy">Yuborilgan ma’lumotlar faqat sizga javob berish uchun ishlatiladi. Uchinchi shaxslarga berilmaydi.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="KI2504 — Computer Engineering — bosh sahifa">
+            <img class="brand-mark" src="assets/ki2504-mark.svg" alt="" width="46" height="46">
+            <span class="brand-text">
+              <strong>KI<span>2504</span></strong>
+              <small>Computer Engineering</small>
+            </span>
+          </a>
+          <p>Kokand University Andijan Branch qoshidagi kompyuter injiniringi guruhi. Biz kod, dizayn va g‘oyalar bilan kelajakni quramiz.</p>
+          <div class="socials">
+            <a href="https://t.me/ki2504" target="_blank" rel="noopener" aria-label="Telegram"><svg class="icon"><use href="#i-telegram"/></svg></a>
+            <a href="https://instagram.com/ki2504" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+            <a href="https://github.com/ki2504" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+            <a href="https://youtube.com/@ki2504" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sahifalar</h4>
+          <a href="#guruh">Guruh haqida</a>
+          <a href="#yonalish">Ta’lim dasturi</a>
+          <a href="#talabalar">Talabalar</a>
+          <a href="#loyihalar">Loyihalar</a>
+          <a href="#faq">Savol-javob</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resurslar</h4>
+          <a href="https://kuaf.uz" target="_blank" rel="noopener">Kokand University</a>
+          <a href="https://kokanduni.uz" target="_blank" rel="noopener">Universitet sayti</a>
+          <a href="#yonalish">O‘quv rejasi</a>
+          <a href="#aloqa">Hamkorlik</a>
+          <a href="mailto:ki2504@kokanduni.uz">Email yozish</a>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Bog‘lanish</h4>
+          <p>Andijon, Bobur shoh ko‘chasi, 2-B</p>
+          <a href="mailto:ki2504@kokanduni.uz">ki2504@kokanduni.uz</a>
+          <a href="tel:+998735455555">+998 73 545-55-55</a>
+          <span class="footer-time" id="footerTime">Andijon · --:--</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> KI2504. Barcha huquqlar himoyalangan.</p>
+        <p class="footer-made">Kokand University Andijan Branch · <span class="heart">♥</span> bilan yaratilgan</p>
+        <button class="to-top-inline" id="toTop" type="button" aria-label="Yuqoriga — sahifa boshiga qaytish">
+          Yuqoriga <svg class="icon icon-sm"><use href="#i-arrow-down"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search palette -->
+  <dialog class="palette" id="searchDialog" aria-labelledby="searchTitle">
+    <div class="palette-inner">
+      <h2 class="sr-only" id="searchTitle">Sayt bo‘yicha qidirish</h2>
+      <div class="palette-search">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <input id="searchInput" type="text" role="combobox" aria-expanded="true" aria-controls="searchResults" aria-autocomplete="list" aria-label="Sayt bo‘yicha qidirish" placeholder="Sahifa, talaba yoki loyiha qidiring..." autocomplete="off" spellcheck="false">
+        <kbd>Esc</kbd>
+      </div>
+      <div class="palette-body">
+        <p class="palette-label" id="searchStatus" role="status" aria-live="polite">Tez havolalar</p>
+        <ul class="search-results" id="searchResults" role="listbox" aria-label="Qidiruv natijalari"></ul>
+      </div>
+      <div class="palette-foot">
+        <span><kbd>↑</kbd><kbd>↓</kbd> tanlash</span>
+        <span><kbd>↵</kbd> ochish</span>
+        <span><kbd>esc</kbd> yopish</span>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Student modal -->
+  <dialog class="student-dialog" id="studentDialog" aria-labelledby="studentName">
+    <div class="student-modal">
+      <button class="modal-close" id="closeStudent" type="button" aria-label="Yopish">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+      <div id="studentModalBody"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
